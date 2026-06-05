@@ -1,0 +1,80 @@
+{
+    "gaps": {
+        "total_gaps": 3,
+        "detected_gaps": [
+            1031,
+            1032,
+            1081
+        ]
+    },
+    "duplicates": {
+        "total_duplicates": 1,
+        "duplicate_details": [
+            {
+                "Factura": 1019,
+                "repeticiones": 2
+            }
+        ]
+    },
+    "benford": {
+        "status": "Análisis completado con éxito.",
+        "alerta_anomalia": true,
+        "total_registros_analizados": 98,
+        "distribucion": {
+            "1": {
+                "observado_pct": 26.53,
+                "teorico_pct": 30.1,
+                "desviacion_abs": 3.57,
+                "estado": "OK"
+            },
+            "2": {
+                "observado_pct": 10.2,
+                "teorico_pct": 17.61,
+                "desviacion_abs": 7.41,
+                "estado": "⚠️ Desviación"
+            },
+            "3": {
+                "observado_pct": 14.29,
+                "teorico_pct": 12.49,
+                "desviacion_abs": 1.79,
+                "estado": "OK"
+            },
+            "4": {
+                "observado_pct": 13.27,
+                "teorico_pct": 9.69,
+                "desviacion_abs": 3.57,
+                "estado": "OK"
+            },
+            "5": {
+                "observado_pct": 10.2,
+                "teorico_pct": 7.92,
+                "desviacion_abs": 2.29,
+                "estado": "OK"
+            },
+            "6": {
+                "observado_pct": 8.16,
+                "teorico_pct": 6.69,
+                "desviacion_abs": 1.47,
+                "estado": "OK"
+            },
+            "7": {
+                "observado_pct": 6.12,
+                "teorico_pct": 5.8,
+                "desviacion_abs": 0.32,
+                "estado": "OK"
+            },
+            "8": {
+                "observado_pct": 6.12,
+                "teorico_pct": 5.12,
+                "desviacion_abs": 1.01,
+                "estado": "OK"
+            },
+            "9": {
+                "observado_pct": 5.1,
+                "teorico_pct": 4.58,
+                "desviacion_abs": 0.53,
+                "estado": "OK"
+            }
+        }
+    }
+}
